@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\bin\Debug\net10.0\guizgame.exe
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\bin\Debug\net10.0\guizgame.deps.json
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\bin\Debug\net10.0\guizgame.runtimeconfig.json
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\bin\Debug\net10.0\guizgame.dll
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\bin\Debug\net10.0\guizgame.pdb
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\obj\Debug\net10.0\guizgame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\obj\Debug\net10.0\guizgame.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\obj\Debug\net10.0\guizgame.AssemblyInfo.cs
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\obj\Debug\net10.0\guizgame.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\obj\Debug\net10.0\guizgame.dll
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\obj\Debug\net10.0\refint\guizgame.dll
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\obj\Debug\net10.0\guizgame.pdb
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\obj\Debug\net10.0\guizgame.genruntimeconfig.cache
+C:\Users\DELL\Desktop\QuizGameEngine\guizgame\obj\Debug\net10.0\ref\guizgame.dll
